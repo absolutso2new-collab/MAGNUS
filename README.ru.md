@@ -4,9 +4,12 @@
 
 Личный локальный ИИ-ассистент для Windows (Electron + TypeScript) с управлением ПК, поддержкой локальных (Ollama) и облачных моделей, строгой изоляцией приватных данных и **мгновенным zero-LLM fast-path** для быстрых команд.
 
-![MAGNUS Demo](docs/media/real_demo.gif)
+![MAGNUS Walkthrough](docs/media/walkthrough.gif)
 
-![MAGNUS Preview](docs/media/real_preview.png)
+### Скриншоты
+| Чат | Автомат (Управление ПК) | Инструменты и MCP |
+| :---: | :---: | :---: |
+| ![Чат](docs/media/shot_chat.png) | ![Автомат](docs/media/shot_automat.png) | ![Инструменты](docs/media/shot_tools.png) |
 
 ## Возможности
 - **Мгновенный zero-LLM fast-path** (`src/app/main/computer/fast-commands.ts`): частые команды управления ПК (медиа/громкость, скролл, хоткеи, открытие программ и папок, поиск) выполняются детерминированно за `<1 мс` без ожидания локальной или облачной модели.
