@@ -1,0 +1,71 @@
+{
+  "appId": "local.magnus.assistant",
+  "productName": "Magnus",
+  "copyright": "M.A.G.N.U.S",
+  "asar": true,
+  "asarUnpack": [
+    "**/*.node"
+  ],
+  "publish": null,
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "out/**/*",
+    "assets/**/*",
+    "package.json",
+    "!**/.env",
+    "!**/.env.*",
+    "!**/*.key",
+    "!**/*.pem",
+    "!**/*.db",
+    "!**/*.sqlite",
+    "!**/*.db-wal",
+    "!**/*.db-shm",
+    "!**/*.map",
+    "!**/*.ts",
+    "!**/.git/**",
+    "!**/tests/**",
+    "!**/docs/**"
+  ],
+  "win": {
+    "icon": "assets/icon.ico",
+    "target": [
+      {
+        "target": "nsis",
+        "arch": [
+          "x64"
+        ]
+      }
+    ],
+    "requestedExecutionLevel": "asInvoker",
+    "signAndEditExecutable": true
+  },
+  "nsis": {
+    "oneClick": true,
+    "perMachine": false,
+    "allowElevation": false,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Magnus",
+    "runAfterFinish": true,
+    "deleteAppDataOnUninstall": false,
+    "installerIcon": "assets/icon.ico",
+    "uninstallerIcon": "assets/icon.ico"
+  },
+  "extraMetadata": {
+    "magnusFuses": true
+  },
+  "electronFuses": {
+    "runAsNode": false,
+    "enableCookieEncryption": false,
+    "enableNodeOptionsEnvironmentVariable": false,
+    "enableNodeCliInspectArguments": false,
+    "enableEmbeddedAsarIntegrityValidation": true,
+    "onlyLoadAppFromAsar": true,
+    "loadBrowserProcessSpecificV8Snapshot": false,
+    "grantFileProtocolExtraPrivileges": false
+  },
+  "electronDist": "node_modules/electron/dist",
+  "npmRebuild": false
+}

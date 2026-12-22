@@ -1,0 +1,97 @@
+/* Design tokens: the only place with colours, fonts, radii and spacing. Change the theme here. */
+:root {
+  --color-bg: #0b1118; /* keep in sync with WINDOW_BACKGROUND in main/web-preferences.ts */
+  --color-surface: #111a24;
+  --color-surface-2: #16222f;
+  --color-line: #213245;
+  --color-text: #d6e3ef;
+  --color-text-dim: #7f96ab;
+  --color-accent: #3fb6ff;
+  --color-accent-dim: #1d5f88;
+  --color-ok: #46d39a;
+  --color-warn: #f2b84b;
+  --color-danger: #ff5d6c;
+
+  --font-ui: 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', Consolas, 'Courier New', monospace;
+
+  --fs-xs: 12px;
+  --fs-sm: 13px;
+  --fs-md: 15px;
+  --fs-lg: 20px;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 40px;
+
+  --line: 1px solid var(--color-line);
+
+  /* UI v2: glass. New names only: the approval and access windows keep the values above. */
+  --color-accent-glow: rgba(63, 182, 255, 0.35);
+  --glass-bg: rgba(22, 34, 52, 0.55);
+  --glass-bg-solid: #16222f; /* the fill when the system cannot blur */
+  --glass-line: rgba(120, 170, 255, 0.18);
+  --glass-blur: blur(18px) saturate(140%);
+  --glass-sheen: linear-gradient(155deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0) 38%);
+  --shadow-glass: 0 10px 30px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  --shadow-raised: 0 3px 10px rgba(0, 0, 0, 0.3);
+  --focus-ring: 0 0 0 4px var(--color-accent-glow);
+  --radius-lg: 14px;
+  --titlebar-height: 48px; /* keep in sync with TITLEBAR_HEIGHT in main/web-preferences.ts */
+  --sidebar-width: 220px;
+  --topbar-item-height: 28px; /* the picture and the state chip in the bar have the same height */
+  /* the width the system window buttons take at the right edge (0 when there is no overlay) */
+  --titlebar-reserve: calc(100vw - env(titlebar-area-x, 0px) - env(titlebar-area-width, 100vw));
+
+  /* UI redesign: one flat dark system. The names above stay (the approval and access windows use them); these are new. */
+  --color-text-muted: #9db2c5; /* secondary text: 8:1 on the page colour */
+  --color-user-bubble: #1d4f7a;
+  --color-user-text: #f2f8ff;
+  --color-accent-ink: #06121c; /* text on a filled accent button */
+  --color-hover: rgba(255, 255, 255, 0.06);
+  --color-active: rgba(63, 182, 255, 0.14);
+  --color-code-bg: #0d151e;
+  --color-focus: #6cc6ff;
+  --syn-keyword: #c792ea;
+  --syn-string: #a5e075;
+  --syn-comment: #7f96ab;
+  --syn-number: #f2b84b;
+
+  --fs-base: 14px;
+  --fs-xl: 24px;
+  --lh-text: 1.6;
+  --lh-tight: 1.35;
+  --radius-pill: 999px;
+  --radius-xl: 18px;
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-2: 0 12px 32px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(120, 170, 255, 0.14);
+
+  /* animations: 120 to 200 ms */
+  --dur-fast: 120ms;
+  --dur-base: 160ms;
+  --dur-slow: 200ms;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  --col-width: 820px; /* the chat column */
+  --sidebar-width-collapsed: 56px;
+  --panel-width: 320px;
+  color-scheme: dark;
+}
+
+/* the text size the owner picked in Настройки → Внешний вид (a data attribute: the page CSP forbids style attributes) */
+:root[data-scale='lg'] {
+  --fs-sm: 14px;
+  --fs-base: 15px;
+  --fs-md: 16px;
+}
+:root[data-scale='xl'] {
+  --fs-sm: 15px;
+  --fs-base: 16px;
+  --fs-md: 17px;
+}

@@ -1,0 +1,13 @@
+# Node / Electron / Web
+**/node_modules/
+**/dist/
+**/out/
+**/build/
+.next/
+.svelte-kit/
+tools/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+.git/
+*.log

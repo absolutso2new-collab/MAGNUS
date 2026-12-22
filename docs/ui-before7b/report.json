@@ -1,0 +1,90 @@
+{
+  "failures": [
+    "720x560: a word of the top bar is cut: «Голос выкл.»",
+    "720x560: a word of the top bar is cut: «Доступ: уровень 3»",
+    "720x560: a word of the top bar is cut: «Стоп уровня»"
+  ],
+  "checks": [
+    {
+      "size": "1280x800",
+      "screen": "topbar",
+      "cut": [],
+      "hidden": [],
+      "killWhole": true,
+      "fold": null,
+      "barScrolls": false,
+      "killInside": true,
+      "overlaps": 0
+    },
+    {
+      "size": "1920x1080",
+      "screen": "topbar",
+      "cut": [],
+      "hidden": [],
+      "killWhole": true,
+      "fold": null,
+      "barScrolls": false,
+      "killInside": true,
+      "overlaps": 0
+    },
+    {
+      "size": "1000x700",
+      "screen": "topbar",
+      "cut": [],
+      "hidden": [],
+      "killWhole": true,
+      "fold": null,
+      "barScrolls": false,
+      "killInside": true,
+      "overlaps": 0
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "topbar",
+      "cut": [],
+      "hidden": [],
+      "killWhole": true,
+      "fold": null,
+      "barScrolls": false,
+      "killInside": true,
+      "overlaps": 0
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "topbar",
+      "cut": [],
+      "hidden": [],
+      "killWhole": true,
+      "fold": null,
+      "barScrolls": false,
+      "killInside": true,
+      "overlaps": 0
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "topbar",
+      "cut": [],
+      "hidden": [],
+      "killWhole": true,
+      "fold": null,
+      "barScrolls": false,
+      "killInside": true,
+      "overlaps": 0
+    },
+    {
+      "size": "720x560",
+      "screen": "topbar",
+      "cut": [
+        "Голос выкл.",
+        "Доступ: уровень 3",
+        "Стоп уровня"
+      ],
+      "hidden": [],
+      "killWhole": true,
+      "fold": null,
+      "barScrolls": false,
+      "killInside": true,
+      "overlaps": 0
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "failures": [],
+  "checks": [
+    {
+      "size": "1280x800",
+      "screen": "settings-voice",
+      "horizontalOverflow": false,
+      "cards": 1,
+      "minCardGap": null,
+      "itemOverlaps": 0,
+      "innerOverlaps": 0,
+      "clipped": 0,
+      "minItemGap": 0,
+      "scrollHeight": 1554,
+      "clientHeight": 752,
+      "heads": [
+        "Голос"
+      ]
+    },
+    {
+      "size": "1920x1080",
+      "screen": "settings-voice",
+      "horizontalOverflow": false,
+      "cards": 1,
+      "minCardGap": null,
+      "itemOverlaps": 0,
+      "innerOverlaps": 0,
+      "clipped": 0,
+      "minItemGap": 0,
+      "scrollHeight": 1554,
+      "clientHeight": 1032,
+      "heads": [
+        "Голос"
+      ]
+    },
+    {
+      "size": "1000x700",
+      "screen": "settings-voice",
+      "horizontalOverflow": false,
+      "cards": 1,
+      "minCardGap": null,
+      "itemOverlaps": 0,
+      "innerOverlaps": 0,
+      "clipped": 0,
+      "minItemGap": 0,
+      "scrollHeight": 1607,
+      "clientHeight": 652,
+      "heads": [
+        "Голос"
+      ]
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "settings-voice",
+      "horizontalOverflow": false,
+      "cards": 1,
+      "minCardGap": null,
+      "itemOverlaps": 0,
+      "innerOverlaps": 0,
+      "clipped": 0,
+      "minItemGap": 0,
+      "scrollHeight": 1554,
+      "clientHeight": 816,
+      "heads": [
+        "Голос"
+      ]
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "settings-voice",
+      "horizontalOverflow": false,
+      "cards": 1,
+      "minCardGap": null,
+      "itemOverlaps": 0,
+      "innerOverlaps": 0,
+      "clipped": 0,
+      "minItemGap": 0,
+      "scrollHeight": 1554,
+      "clientHeight": 672,
+      "heads": [
+        "Голос"
+      ]
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "settings-voice",
+      "horizontalOverflow": false,
+      "cards": 1,
+      "minCardGap": null,
+      "itemOverlaps": 0,
+      "innerOverlaps": 0,
+      "clipped": 0,
+      "minItemGap": 0,
+      "scrollHeight": 1607,
+      "clientHeight": 652,
+      "heads": [
+        "Голос"
+      ]
+    },
+    {
+      "size": "720x560",
+      "screen": "settings-voice",
+      "horizontalOverflow": false,
+      "cards": 1,
+      "minCardGap": null,
+      "itemOverlaps": 0,
+      "innerOverlaps": 0,
+      "clipped": 0,
+      "minItemGap": 0,
+      "scrollHeight": 1677,
+      "clientHeight": 512,
+      "heads": [
+        "Голос"
+      ]
+    }
+  ]
+}

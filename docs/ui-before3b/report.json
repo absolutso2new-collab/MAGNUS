@@ -1,0 +1,1158 @@
+{
+  "failures": [
+    "harness: TypeError: Cannot read properties of undefined (reading 'length')"
+  ],
+  "checks": [
+    {
+      "size": "1280x800",
+      "screen": "chat",
+      "count": 49,
+      "cardWidths": [],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "settings-Голос",
+      "count": 99,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "settings-Безопасность",
+      "count": 26,
+      "cardWidths": [
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "settings-Модели",
+      "count": 11,
+      "cardWidths": [],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "settings-Внешний вид",
+      "count": 20,
+      "cardWidths": [
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "settings-Лимиты запуска",
+      "count": 43,
+      "cardWidths": [
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "models",
+      "count": 72,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992,
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "mcp",
+      "count": 14,
+      "cardWidths": [
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "memory",
+      "count": 19,
+      "cardWidths": [
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "logs",
+      "count": 10,
+      "cardWidths": [
+        1018
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "help",
+      "count": 28,
+      "cardWidths": [],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "chat",
+      "count": 49,
+      "cardWidths": [],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "settings-Голос",
+      "count": 99,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "settings-Безопасность",
+      "count": 26,
+      "cardWidths": [
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "settings-Модели",
+      "count": 11,
+      "cardWidths": [],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "settings-Внешний вид",
+      "count": 20,
+      "cardWidths": [
+        992
+      ],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "settings-Лимиты запуска",
+      "count": 43,
+      "cardWidths": [
+        992
+      ],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "models",
+      "count": 72,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992,
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "mcp",
+      "count": 14,
+      "cardWidths": [
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "memory",
+      "count": 19,
+      "cardWidths": [
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "logs",
+      "count": 10,
+      "cardWidths": [
+        1658
+      ],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "help",
+      "count": 28,
+      "cardWidths": [],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "chat",
+      "count": 49,
+      "cardWidths": [],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "settings-Голос",
+      "count": 99,
+      "cardWidths": [
+        738,
+        738,
+        738,
+        738,
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "settings-Безопасность",
+      "count": 26,
+      "cardWidths": [
+        738,
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "settings-Модели",
+      "count": 11,
+      "cardWidths": [],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "settings-Внешний вид",
+      "count": 20,
+      "cardWidths": [
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "settings-Лимиты запуска",
+      "count": 43,
+      "cardWidths": [
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "models",
+      "count": 72,
+      "cardWidths": [
+        738,
+        738,
+        738,
+        738,
+        738,
+        738,
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "mcp",
+      "count": 14,
+      "cardWidths": [
+        738,
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "memory",
+      "count": 19,
+      "cardWidths": [
+        738,
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "logs",
+      "count": 10,
+      "cardWidths": [
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "help",
+      "count": 28,
+      "cardWidths": [],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "chat",
+      "count": 49,
+      "cardWidths": [],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "settings-Голос",
+      "count": 99,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "settings-Безопасность",
+      "count": 26,
+      "cardWidths": [
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "settings-Модели",
+      "count": 11,
+      "cardWidths": [],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "settings-Внешний вид",
+      "count": 20,
+      "cardWidths": [
+        992
+      ],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "settings-Лимиты запуска",
+      "count": 43,
+      "cardWidths": [
+        992
+      ],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "models",
+      "count": 72,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992,
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "mcp",
+      "count": 14,
+      "cardWidths": [
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "memory",
+      "count": 19,
+      "cardWidths": [
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "logs",
+      "count": 10,
+      "cardWidths": [
+        1274
+      ],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "help",
+      "count": 28,
+      "cardWidths": [],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "chat",
+      "count": 49,
+      "cardWidths": [],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "settings-Голос",
+      "count": 99,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "settings-Безопасность",
+      "count": 26,
+      "cardWidths": [
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "settings-Модели",
+      "count": 11,
+      "cardWidths": [],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "settings-Внешний вид",
+      "count": 20,
+      "cardWidths": [
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "settings-Лимиты запуска",
+      "count": 43,
+      "cardWidths": [
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "models",
+      "count": 72,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992,
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "mcp",
+      "count": 14,
+      "cardWidths": [
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "memory",
+      "count": 19,
+      "cardWidths": [
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "logs",
+      "count": 10,
+      "cardWidths": [
+        1018
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "help",
+      "count": 28,
+      "cardWidths": [],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "chat",
+      "count": 49,
+      "cardWidths": [],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "settings-Голос",
+      "count": 99,
+      "cardWidths": [
+        738,
+        738,
+        738,
+        738,
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "settings-Безопасность",
+      "count": 26,
+      "cardWidths": [
+        738,
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "settings-Модели",
+      "count": 11,
+      "cardWidths": [],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "settings-Внешний вид",
+      "count": 20,
+      "cardWidths": [
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "settings-Лимиты запуска",
+      "count": 43,
+      "cardWidths": [
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "models",
+      "count": 72,
+      "cardWidths": [
+        738,
+        738,
+        738,
+        738,
+        738,
+        738,
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "mcp",
+      "count": 14,
+      "cardWidths": [
+        738,
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "memory",
+      "count": 19,
+      "cardWidths": [
+        738,
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "logs",
+      "count": 10,
+      "cardWidths": [
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "help",
+      "count": 28,
+      "cardWidths": [],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "chat",
+      "count": 49,
+      "cardWidths": [],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "settings-Голос",
+      "count": 99,
+      "cardWidths": [
+        606,
+        606,
+        606,
+        606,
+        606,
+        606
+      ],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "settings-Безопасность",
+      "count": 26,
+      "cardWidths": [
+        606,
+        606,
+        606
+      ],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "settings-Модели",
+      "count": 11,
+      "cardWidths": [],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "settings-Внешний вид",
+      "count": 20,
+      "cardWidths": [
+        606
+      ],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "settings-Лимиты запуска",
+      "count": 43,
+      "cardWidths": [
+        606
+      ],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "models",
+      "count": 72,
+      "cardWidths": [
+        606,
+        606,
+        606,
+        606,
+        606,
+        606,
+        606,
+        606
+      ],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "mcp",
+      "count": 14,
+      "cardWidths": [
+        606,
+        606,
+        606
+      ],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "memory",
+      "count": 19,
+      "cardWidths": [
+        606,
+        606,
+        606
+      ],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "logs",
+      "count": 10,
+      "cardWidths": [
+        606
+      ],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "help",
+      "count": 28,
+      "cardWidths": [],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "state-error-logs",
+      "count": 2,
+      "problems": []
+    },
+    {
+      "size": "1280x800",
+      "screen": "state-error-logs",
+      "stateFound": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "state-error-memory",
+      "count": 9,
+      "problems": []
+    },
+    {
+      "size": "1280x800",
+      "screen": "state-error-memory",
+      "stateFound": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "state-error-models",
+      "count": 29,
+      "problems": []
+    },
+    {
+      "size": "1280x800",
+      "screen": "state-error-models",
+      "stateFound": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "state-error-mcp",
+      "count": 8,
+      "problems": []
+    },
+    {
+      "size": "1280x800",
+      "screen": "state-error-mcp",
+      "stateFound": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "state-error-settings",
+      "count": 11,
+      "problems": []
+    },
+    {
+      "size": "1280x800",
+      "screen": "state-error-settings",
+      "stateFound": false
+    },
+    {
+      "size": "720x560",
+      "screen": "state-error-logs",
+      "count": 2,
+      "problems": []
+    },
+    {
+      "size": "720x560",
+      "screen": "state-error-logs",
+      "stateFound": false
+    },
+    {
+      "size": "720x560",
+      "screen": "state-error-memory",
+      "count": 9,
+      "problems": []
+    },
+    {
+      "size": "720x560",
+      "screen": "state-error-memory",
+      "stateFound": false
+    },
+    {
+      "size": "720x560",
+      "screen": "state-error-models",
+      "count": 29,
+      "problems": []
+    },
+    {
+      "size": "720x560",
+      "screen": "state-error-models",
+      "stateFound": false
+    },
+    {
+      "size": "720x560",
+      "screen": "state-error-mcp",
+      "count": 8,
+      "problems": []
+    },
+    {
+      "size": "720x560",
+      "screen": "state-error-mcp",
+      "stateFound": false
+    },
+    {
+      "size": "720x560",
+      "screen": "state-error-settings",
+      "count": 11,
+      "problems": []
+    },
+    {
+      "size": "720x560",
+      "screen": "state-error-settings",
+      "stateFound": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "state-loading-logs",
+      "count": 2,
+      "problems": []
+    },
+    {
+      "size": "1280x800",
+      "screen": "state-loading-logs",
+      "stateFound": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "state-loading-memory",
+      "count": 8,
+      "problems": []
+    },
+    {
+      "size": "1280x800",
+      "screen": "state-loading-memory",
+      "stateFound": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "state-loading-models",
+      "count": 28,
+      "problems": []
+    },
+    {
+      "size": "1280x800",
+      "screen": "state-loading-models",
+      "stateFound": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "state-loading-mcp",
+      "count": 8,
+      "problems": []
+    },
+    {
+      "size": "1280x800",
+      "screen": "state-loading-mcp",
+      "stateFound": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "state-loading-settings",
+      "count": 11,
+      "problems": []
+    },
+    {
+      "size": "1280x800",
+      "screen": "state-loading-settings",
+      "stateFound": false
+    },
+    {
+      "size": "720x560",
+      "screen": "state-loading-logs",
+      "count": 2,
+      "problems": []
+    },
+    {
+      "size": "720x560",
+      "screen": "state-loading-logs",
+      "stateFound": false
+    },
+    {
+      "size": "720x560",
+      "screen": "state-loading-memory",
+      "count": 8,
+      "problems": []
+    },
+    {
+      "size": "720x560",
+      "screen": "state-loading-memory",
+      "stateFound": false
+    },
+    {
+      "size": "720x560",
+      "screen": "state-loading-models",
+      "count": 28,
+      "problems": []
+    },
+    {
+      "size": "720x560",
+      "screen": "state-loading-models",
+      "stateFound": false
+    },
+    {
+      "size": "720x560",
+      "screen": "state-loading-mcp",
+      "count": 8,
+      "problems": []
+    },
+    {
+      "size": "720x560",
+      "screen": "state-loading-mcp",
+      "stateFound": false
+    },
+    {
+      "size": "720x560",
+      "screen": "state-loading-settings",
+      "count": 11,
+      "problems": []
+    },
+    {
+      "size": "720x560",
+      "screen": "state-loading-settings",
+      "stateFound": false
+    }
+  ]
+}

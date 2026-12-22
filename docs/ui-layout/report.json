@@ -1,0 +1,1236 @@
+{
+  "failures": [],
+  "checks": [
+    {
+      "size": "dialog",
+      "screen": "first-run-dialog",
+      "asymmetries": 0,
+      "framed": 1
+    },
+    {
+      "size": "1280x800",
+      "screen": "chat",
+      "asymmetries": 0,
+      "framed": 6,
+      "count": 59,
+      "cardWidths": [],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "settings-Голос",
+      "asymmetries": 0,
+      "framed": 12,
+      "count": 94,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "settings-Безопасность",
+      "asymmetries": 0,
+      "framed": 6,
+      "count": 33,
+      "cardWidths": [
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "settings-Модели",
+      "asymmetries": 0,
+      "framed": 3,
+      "count": 20,
+      "cardWidths": [
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "settings-Внешний вид",
+      "asymmetries": 0,
+      "framed": 2,
+      "count": 22,
+      "cardWidths": [
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "settings-Лимиты запуска",
+      "asymmetries": 0,
+      "framed": 6,
+      "count": 58,
+      "cardWidths": [
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "models",
+      "asymmetries": 0,
+      "framed": 21,
+      "count": 87,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992,
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "mcp",
+      "asymmetries": 0,
+      "framed": 3,
+      "count": 13,
+      "cardWidths": [
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "browser",
+      "asymmetries": 0,
+      "framed": 10,
+      "count": 29,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "memory",
+      "asymmetries": 0,
+      "framed": 8,
+      "count": 33,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "logs",
+      "asymmetries": 0,
+      "framed": 3,
+      "count": 21,
+      "cardWidths": [
+        1018
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x800",
+      "screen": "help",
+      "asymmetries": 0,
+      "framed": 23,
+      "count": 31,
+      "cardWidths": [],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "chat",
+      "asymmetries": 0,
+      "framed": 6,
+      "count": 59,
+      "cardWidths": [],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "settings-Голос",
+      "asymmetries": 0,
+      "framed": 12,
+      "count": 94,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "settings-Безопасность",
+      "asymmetries": 0,
+      "framed": 6,
+      "count": 33,
+      "cardWidths": [
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "settings-Модели",
+      "asymmetries": 0,
+      "framed": 3,
+      "count": 20,
+      "cardWidths": [
+        992
+      ],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "settings-Внешний вид",
+      "asymmetries": 0,
+      "framed": 2,
+      "count": 22,
+      "cardWidths": [
+        992,
+        992
+      ],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "settings-Лимиты запуска",
+      "asymmetries": 0,
+      "framed": 6,
+      "count": 58,
+      "cardWidths": [
+        992
+      ],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "models",
+      "asymmetries": 0,
+      "framed": 21,
+      "count": 87,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992,
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "mcp",
+      "asymmetries": 0,
+      "framed": 3,
+      "count": 13,
+      "cardWidths": [
+        992,
+        992
+      ],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "browser",
+      "asymmetries": 0,
+      "framed": 10,
+      "count": 29,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "memory",
+      "asymmetries": 0,
+      "framed": 8,
+      "count": 33,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "logs",
+      "asymmetries": 0,
+      "framed": 3,
+      "count": 21,
+      "cardWidths": [
+        1658
+      ],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1920x1080",
+      "screen": "help",
+      "asymmetries": 0,
+      "framed": 23,
+      "count": 31,
+      "cardWidths": [],
+      "screenWidth": 1716,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "chat",
+      "asymmetries": 0,
+      "framed": 6,
+      "count": 59,
+      "cardWidths": [],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "settings-Голос",
+      "asymmetries": 0,
+      "framed": 12,
+      "count": 94,
+      "cardWidths": [
+        738,
+        738,
+        738,
+        738,
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "settings-Безопасность",
+      "asymmetries": 0,
+      "framed": 6,
+      "count": 33,
+      "cardWidths": [
+        738,
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "settings-Модели",
+      "asymmetries": 0,
+      "framed": 3,
+      "count": 20,
+      "cardWidths": [
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "settings-Внешний вид",
+      "asymmetries": 0,
+      "framed": 2,
+      "count": 22,
+      "cardWidths": [
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "settings-Лимиты запуска",
+      "asymmetries": 0,
+      "framed": 6,
+      "count": 58,
+      "cardWidths": [
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "models",
+      "asymmetries": 0,
+      "framed": 21,
+      "count": 87,
+      "cardWidths": [
+        738,
+        738,
+        738,
+        738,
+        738,
+        738,
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "mcp",
+      "asymmetries": 0,
+      "framed": 3,
+      "count": 13,
+      "cardWidths": [
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "browser",
+      "asymmetries": 0,
+      "framed": 10,
+      "count": 29,
+      "cardWidths": [
+        738,
+        738,
+        738,
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "memory",
+      "asymmetries": 0,
+      "framed": 8,
+      "count": 33,
+      "cardWidths": [
+        738,
+        738,
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "logs",
+      "asymmetries": 0,
+      "framed": 3,
+      "count": 21,
+      "cardWidths": [
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700",
+      "screen": "help",
+      "asymmetries": 0,
+      "framed": 23,
+      "count": 31,
+      "cardWidths": [],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "chat",
+      "asymmetries": 0,
+      "framed": 6,
+      "count": 59,
+      "cardWidths": [],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "settings-Голос",
+      "asymmetries": 0,
+      "framed": 12,
+      "count": 94,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "settings-Безопасность",
+      "asymmetries": 0,
+      "framed": 6,
+      "count": 33,
+      "cardWidths": [
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "settings-Модели",
+      "asymmetries": 0,
+      "framed": 3,
+      "count": 20,
+      "cardWidths": [
+        992
+      ],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "settings-Внешний вид",
+      "asymmetries": 0,
+      "framed": 2,
+      "count": 22,
+      "cardWidths": [
+        992,
+        992
+      ],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "settings-Лимиты запуска",
+      "asymmetries": 0,
+      "framed": 6,
+      "count": 58,
+      "cardWidths": [
+        992
+      ],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "models",
+      "asymmetries": 0,
+      "framed": 21,
+      "count": 87,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992,
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "mcp",
+      "asymmetries": 0,
+      "framed": 3,
+      "count": 13,
+      "cardWidths": [
+        992,
+        992
+      ],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "browser",
+      "asymmetries": 0,
+      "framed": 10,
+      "count": 29,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "memory",
+      "asymmetries": 0,
+      "framed": 8,
+      "count": 33,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "logs",
+      "asymmetries": 0,
+      "framed": 3,
+      "count": 21,
+      "cardWidths": [
+        1274
+      ],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "help",
+      "asymmetries": 0,
+      "framed": 23,
+      "count": 31,
+      "cardWidths": [],
+      "screenWidth": 1332,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "chat",
+      "asymmetries": 0,
+      "framed": 6,
+      "count": 59,
+      "cardWidths": [],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "settings-Голос",
+      "asymmetries": 0,
+      "framed": 12,
+      "count": 94,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "settings-Безопасность",
+      "asymmetries": 0,
+      "framed": 6,
+      "count": 33,
+      "cardWidths": [
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "settings-Модели",
+      "asymmetries": 0,
+      "framed": 3,
+      "count": 20,
+      "cardWidths": [
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "settings-Внешний вид",
+      "asymmetries": 0,
+      "framed": 2,
+      "count": 22,
+      "cardWidths": [
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "settings-Лимиты запуска",
+      "asymmetries": 0,
+      "framed": 6,
+      "count": 58,
+      "cardWidths": [
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "models",
+      "asymmetries": 0,
+      "framed": 21,
+      "count": 87,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992,
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "mcp",
+      "asymmetries": 0,
+      "framed": 3,
+      "count": 13,
+      "cardWidths": [
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "browser",
+      "asymmetries": 0,
+      "framed": 10,
+      "count": 29,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "memory",
+      "asymmetries": 0,
+      "framed": 8,
+      "count": 33,
+      "cardWidths": [
+        992,
+        992,
+        992,
+        992
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "logs",
+      "asymmetries": 0,
+      "framed": 3,
+      "count": 21,
+      "cardWidths": [
+        1018
+      ],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "help",
+      "asymmetries": 0,
+      "framed": 23,
+      "count": 31,
+      "cardWidths": [],
+      "screenWidth": 1076,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "chat",
+      "asymmetries": 0,
+      "framed": 6,
+      "count": 59,
+      "cardWidths": [],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "settings-Голос",
+      "asymmetries": 0,
+      "framed": 12,
+      "count": 94,
+      "cardWidths": [
+        738,
+        738,
+        738,
+        738,
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "settings-Безопасность",
+      "asymmetries": 0,
+      "framed": 6,
+      "count": 33,
+      "cardWidths": [
+        738,
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "settings-Модели",
+      "asymmetries": 0,
+      "framed": 3,
+      "count": 20,
+      "cardWidths": [
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "settings-Внешний вид",
+      "asymmetries": 0,
+      "framed": 2,
+      "count": 22,
+      "cardWidths": [
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "settings-Лимиты запуска",
+      "asymmetries": 0,
+      "framed": 6,
+      "count": 58,
+      "cardWidths": [
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "models",
+      "asymmetries": 0,
+      "framed": 21,
+      "count": 87,
+      "cardWidths": [
+        738,
+        738,
+        738,
+        738,
+        738,
+        738,
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "mcp",
+      "asymmetries": 0,
+      "framed": 3,
+      "count": 13,
+      "cardWidths": [
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "browser",
+      "asymmetries": 0,
+      "framed": 10,
+      "count": 29,
+      "cardWidths": [
+        738,
+        738,
+        738,
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "memory",
+      "asymmetries": 0,
+      "framed": 8,
+      "count": 33,
+      "cardWidths": [
+        738,
+        738,
+        738,
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "logs",
+      "asymmetries": 0,
+      "framed": 3,
+      "count": 21,
+      "cardWidths": [
+        738
+      ],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "help",
+      "asymmetries": 0,
+      "framed": 23,
+      "count": 31,
+      "cardWidths": [],
+      "screenWidth": 796,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "chat",
+      "asymmetries": 0,
+      "framed": 6,
+      "count": 59,
+      "cardWidths": [],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "settings-Голос",
+      "asymmetries": 0,
+      "framed": 12,
+      "count": 94,
+      "cardWidths": [
+        606,
+        606,
+        606,
+        606,
+        606,
+        606
+      ],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "settings-Безопасность",
+      "asymmetries": 0,
+      "framed": 6,
+      "count": 33,
+      "cardWidths": [
+        606,
+        606,
+        606
+      ],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "settings-Модели",
+      "asymmetries": 0,
+      "framed": 3,
+      "count": 20,
+      "cardWidths": [
+        606
+      ],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "settings-Внешний вид",
+      "asymmetries": 0,
+      "framed": 2,
+      "count": 22,
+      "cardWidths": [
+        606,
+        606
+      ],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "settings-Лимиты запуска",
+      "asymmetries": 0,
+      "framed": 6,
+      "count": 58,
+      "cardWidths": [
+        606
+      ],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "models",
+      "asymmetries": 0,
+      "framed": 21,
+      "count": 87,
+      "cardWidths": [
+        606,
+        606,
+        606,
+        606,
+        606,
+        606,
+        606,
+        606
+      ],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "mcp",
+      "asymmetries": 0,
+      "framed": 3,
+      "count": 13,
+      "cardWidths": [
+        606,
+        606
+      ],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "browser",
+      "asymmetries": 0,
+      "framed": 10,
+      "count": 29,
+      "cardWidths": [
+        606,
+        606,
+        606,
+        606,
+        606
+      ],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "memory",
+      "asymmetries": 0,
+      "framed": 8,
+      "count": 33,
+      "cardWidths": [
+        606,
+        606,
+        606,
+        606
+      ],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "logs",
+      "asymmetries": 0,
+      "framed": 3,
+      "count": 21,
+      "cardWidths": [
+        606
+      ],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    },
+    {
+      "size": "720x560",
+      "screen": "help",
+      "asymmetries": 0,
+      "framed": 23,
+      "count": 31,
+      "cardWidths": [],
+      "screenWidth": 664,
+      "problems": [],
+      "sideways": false
+    }
+  ]
+}

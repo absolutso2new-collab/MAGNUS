@@ -1,0 +1,82 @@
+{
+  "failures": [],
+  "checks": [
+    {
+      "size": "1280x800",
+      "screen": "topbar",
+      "cut": [],
+      "hidden": [],
+      "killWhole": true,
+      "fold": "0",
+      "barScrolls": false,
+      "killInside": true,
+      "overlaps": 0
+    },
+    {
+      "size": "1920x1080",
+      "screen": "topbar",
+      "cut": [],
+      "hidden": [],
+      "killWhole": true,
+      "fold": "0",
+      "barScrolls": false,
+      "killInside": true,
+      "overlaps": 0
+    },
+    {
+      "size": "1000x700",
+      "screen": "topbar",
+      "cut": [],
+      "hidden": [],
+      "killWhole": true,
+      "fold": "2",
+      "barScrolls": false,
+      "killInside": true,
+      "overlaps": 0
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "topbar",
+      "cut": [],
+      "hidden": [],
+      "killWhole": true,
+      "fold": "0",
+      "barScrolls": false,
+      "killInside": true,
+      "overlaps": 0
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "topbar",
+      "cut": [],
+      "hidden": [],
+      "killWhole": true,
+      "fold": "0",
+      "barScrolls": false,
+      "killInside": true,
+      "overlaps": 0
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "topbar",
+      "cut": [],
+      "hidden": [],
+      "killWhole": true,
+      "fold": "2",
+      "barScrolls": false,
+      "killInside": true,
+      "overlaps": 0
+    },
+    {
+      "size": "720x560",
+      "screen": "topbar",
+      "cut": [],
+      "hidden": [],
+      "killWhole": true,
+      "fold": "5",
+      "barScrolls": false,
+      "killInside": true,
+      "overlaps": 0
+    }
+  ]
+}

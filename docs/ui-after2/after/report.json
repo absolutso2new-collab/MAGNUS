@@ -1,0 +1,278 @@
+{
+  "failures": [],
+  "checks": [
+    {
+      "size": "1280x800",
+      "screen": "settings-voice",
+      "horizontalOverflow": false,
+      "cards": 6,
+      "minCardGap": 16,
+      "itemOverlaps": 0,
+      "innerOverlaps": 0,
+      "clipped": 0,
+      "minItemGap": 12,
+      "scrollHeight": 2645,
+      "clientHeight": 752,
+      "heads": [
+        "Голос",
+        "Микрофон",
+        "Распознавание",
+        "Озвучка",
+        "Темп и тайминги",
+        "Отладка"
+      ]
+    },
+    {
+      "size": "1280x800",
+      "screen": "settings-voice-openai",
+      "horizontalOverflow": false,
+      "cards": 6,
+      "minCardGap": 16,
+      "itemOverlaps": 0,
+      "innerOverlaps": 0,
+      "clipped": 0,
+      "minItemGap": 12,
+      "scrollHeight": 2702,
+      "clientHeight": 752,
+      "heads": [
+        "Голос",
+        "Микрофон",
+        "Распознавание",
+        "Озвучка",
+        "Темп и тайминги",
+        "Отладка"
+      ]
+    },
+    {
+      "size": "1280x800",
+      "screen": "settings-voice-elevenlabs",
+      "horizontalOverflow": false,
+      "cards": 6,
+      "minCardGap": 16,
+      "itemOverlaps": 0,
+      "innerOverlaps": 0,
+      "clipped": 0,
+      "minItemGap": 12,
+      "scrollHeight": 2760,
+      "clientHeight": 752,
+      "heads": [
+        "Голос",
+        "Микрофон",
+        "Распознавание",
+        "Озвучка",
+        "Темп и тайминги",
+        "Отладка"
+      ]
+    },
+    {
+      "size": "1280x800",
+      "screen": "settings-voice-yandex",
+      "horizontalOverflow": false,
+      "cards": 6,
+      "minCardGap": 16,
+      "itemOverlaps": 0,
+      "innerOverlaps": 0,
+      "clipped": 0,
+      "minItemGap": 12,
+      "scrollHeight": 2874,
+      "clientHeight": 752,
+      "heads": [
+        "Голос",
+        "Микрофон",
+        "Распознавание",
+        "Озвучка",
+        "Темп и тайминги",
+        "Отладка"
+      ]
+    },
+    {
+      "size": "1920x1080",
+      "screen": "settings-voice",
+      "horizontalOverflow": false,
+      "cards": 6,
+      "minCardGap": 16,
+      "itemOverlaps": 0,
+      "innerOverlaps": 0,
+      "clipped": 0,
+      "minItemGap": 12,
+      "scrollHeight": 2645,
+      "clientHeight": 1032,
+      "heads": [
+        "Голос",
+        "Микрофон",
+        "Распознавание",
+        "Озвучка",
+        "Темп и тайминги",
+        "Отладка"
+      ]
+    },
+    {
+      "size": "1000x700",
+      "screen": "settings-voice",
+      "horizontalOverflow": false,
+      "cards": 6,
+      "minCardGap": 16,
+      "itemOverlaps": 0,
+      "innerOverlaps": 0,
+      "clipped": 0,
+      "minItemGap": 12,
+      "scrollHeight": 2715,
+      "clientHeight": 652,
+      "heads": [
+        "Голос",
+        "Микрофон",
+        "Распознавание",
+        "Озвучка",
+        "Темп и тайминги",
+        "Отладка"
+      ]
+    },
+    {
+      "size": "1536x864-dsf1.25",
+      "screen": "settings-voice",
+      "horizontalOverflow": false,
+      "cards": 6,
+      "minCardGap": 16,
+      "itemOverlaps": 0,
+      "innerOverlaps": 0,
+      "clipped": 0,
+      "minItemGap": 12,
+      "scrollHeight": 2645,
+      "clientHeight": 816,
+      "heads": [
+        "Голос",
+        "Микрофон",
+        "Распознавание",
+        "Озвучка",
+        "Темп и тайминги",
+        "Отладка"
+      ]
+    },
+    {
+      "size": "1280x720-dsf1.5",
+      "screen": "settings-voice",
+      "horizontalOverflow": false,
+      "cards": 6,
+      "minCardGap": 16,
+      "itemOverlaps": 0,
+      "innerOverlaps": 0,
+      "clipped": 0,
+      "minItemGap": 12,
+      "scrollHeight": 2645,
+      "clientHeight": 672,
+      "heads": [
+        "Голос",
+        "Микрофон",
+        "Распознавание",
+        "Озвучка",
+        "Темп и тайминги",
+        "Отладка"
+      ]
+    },
+    {
+      "size": "1000x700-dsf1.25",
+      "screen": "settings-voice",
+      "horizontalOverflow": false,
+      "cards": 6,
+      "minCardGap": 16,
+      "itemOverlaps": 0,
+      "innerOverlaps": 0,
+      "clipped": 0,
+      "minItemGap": 12,
+      "scrollHeight": 2715,
+      "clientHeight": 652,
+      "heads": [
+        "Голос",
+        "Микрофон",
+        "Распознавание",
+        "Озвучка",
+        "Темп и тайминги",
+        "Отладка"
+      ]
+    },
+    {
+      "size": "720x560",
+      "screen": "settings-voice",
+      "horizontalOverflow": false,
+      "cards": 6,
+      "minCardGap": 16,
+      "itemOverlaps": 0,
+      "innerOverlaps": 0,
+      "clipped": 0,
+      "minItemGap": 12,
+      "scrollHeight": 2891,
+      "clientHeight": 512,
+      "heads": [
+        "Голос",
+        "Микрофон",
+        "Распознавание",
+        "Озвучка",
+        "Темп и тайминги",
+        "Отладка"
+      ]
+    },
+    {
+      "size": "720x560",
+      "screen": "settings-voice-openai",
+      "horizontalOverflow": false,
+      "cards": 6,
+      "minCardGap": 16,
+      "itemOverlaps": 0,
+      "innerOverlaps": 0,
+      "clipped": 0,
+      "minItemGap": 12,
+      "scrollHeight": 2948,
+      "clientHeight": 512,
+      "heads": [
+        "Голос",
+        "Микрофон",
+        "Распознавание",
+        "Озвучка",
+        "Темп и тайминги",
+        "Отладка"
+      ]
+    },
+    {
+      "size": "720x560",
+      "screen": "settings-voice-elevenlabs",
+      "horizontalOverflow": false,
+      "cards": 6,
+      "minCardGap": 16,
+      "itemOverlaps": 0,
+      "innerOverlaps": 0,
+      "clipped": 0,
+      "minItemGap": 12,
+      "scrollHeight": 3023,
+      "clientHeight": 512,
+      "heads": [
+        "Голос",
+        "Микрофон",
+        "Распознавание",
+        "Озвучка",
+        "Темп и тайминги",
+        "Отладка"
+      ]
+    },
+    {
+      "size": "720x560",
+      "screen": "settings-voice-yandex",
+      "horizontalOverflow": false,
+      "cards": 6,
+      "minCardGap": 16,
+      "itemOverlaps": 0,
+      "innerOverlaps": 0,
+      "clipped": 0,
+      "minItemGap": 12,
+      "scrollHeight": 3120,
+      "clientHeight": 512,
+      "heads": [
+        "Голос",
+        "Микрофон",
+        "Распознавание",
+        "Озвучка",
+        "Темп и тайминги",
+        "Отладка"
+      ]
+    }
+  ]
+}
