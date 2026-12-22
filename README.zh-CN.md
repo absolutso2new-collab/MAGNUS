@@ -4,9 +4,9 @@
 
 面向 Windows 的本地优先个人 AI 桌面助手（Electron + TypeScript），支持完整电脑控制、本地（Ollama）与云端多模型切换、严格隐私隔离以及**零 LLM 延迟的本地快捷命令通道**。
 
-![MAGNUS Demo](docs/media/demo.gif)
+![MAGNUS Demo](docs/media/real_demo.gif)
 
-![MAGNUS Preview](docs/media/preview.png)
+![MAGNUS Preview](docs/media/real_preview.png)
 
 ## 核心功能
 - **零 LLM 本地快捷通道**（`src/app/main/computer/fast-commands.ts`）：常用桌面指令（媒体/音量、滚动、快捷键、打开应用与文件夹、网页搜索）在 `<1 ms` 内本地即时执行，无需等待本地或云端大模型响应。

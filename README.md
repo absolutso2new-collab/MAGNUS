@@ -4,9 +4,9 @@
 
 Personal local-first AI desktop assistant for Windows (Electron + TypeScript) with full PC control, multi-provider routing (Ollama / OpenAI / Gemini / Groq / OpenRouter), strict privacy boundaries, and an instant **zero-LLM local fast-path** for everyday desktop commands.
 
-![MAGNUS Demo](docs/media/demo.gif)
+![MAGNUS Demo](docs/media/real_demo.gif)
 
-![MAGNUS Preview](docs/media/preview.png)
+![MAGNUS Preview](docs/media/real_preview.png)
 
 ## Features
 - **Instant Zero-LLM Local Fast-Path** (`src/app/main/computer/fast-commands.ts`): common PC commands (media/volume, scrolling, hotkeys, opening apps & folders, web search) execute deterministically in `<1 ms` without waiting for a local or cloud LLM.
